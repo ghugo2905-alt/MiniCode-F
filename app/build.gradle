@@ -1,0 +1,28 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "fr.minicode.app"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "fr.minicode.app"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.1-lecture-seule"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+// Aucune dépendance externe : uniquement le SDK Android.
